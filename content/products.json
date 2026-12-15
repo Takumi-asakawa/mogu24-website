@@ -1200,7 +1200,7 @@
     "newArrival": true,
     "restocked": false,
     "restockPending": false,
-    "published": false,
+    "published": true,
     "order": 41,
     "name": {
       "ja": "青森・八戸 いわや うに一膳の素（80g・1人前）",
