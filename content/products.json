@@ -1165,8 +1165,8 @@
     "category": "deli",
     "price": 650,
     "isNew": false,
-    "recommended": false,
-    "newArrival": true,
+    "recommended": true,
+    "newArrival": false,
     "restocked": false,
     "restockPending": false,
     "published": true,
@@ -1188,6 +1188,32 @@
         "zh": "2026年10月 第104届 Japan Food Selection 食品饮料部门最高奖 Grand Prix",
         "en": "Grand Prix Winner – 104th Japan Food Selection, Food & Beverage Division (October 2026)"
       }
+    }
+  },
+  {
+    "id": "iwaya-uni-ichizen-80g",
+    "image": "/media/mogu24-instagram-product-cover-720-x-720-1204-x-576-1200-x-1200-3-1.png",
+    "category": "rice",
+    "price": 1150,
+    "isNew": false,
+    "recommended": false,
+    "newArrival": true,
+    "restocked": false,
+    "restockPending": false,
+    "published": false,
+    "order": 41,
+    "name": {
+      "ja": "青森・八戸 いわや うに一膳の素（80g・1人前）",
+      "zh": "青森八户 岩屋海胆滑蛋盖饭料（80克・1人份）",
+      "en": "Aomori Hachinohe Iwaya Sea Urchin & Egg Rice Bowl Topping (80g, 1 Serving)"
+    },
+    "description": {
+      "ja": "青森県八戸の郷土料理「うにの卵とじ丼」を、ご家庭で手軽に楽しめる一品。\n\nうにを玉ねぎと卵でとじ、青じその香りを加えた、風味豊かでまろやかな味わいが特徴です。うにの濃厚な旨みと卵のやさしい味わいが、温かいご飯によく合います。\n\n袋のまま熱湯で温め、炊きたてのご飯にかけるだけで、八戸ならではの郷土料理をお楽しみいただけます。お好みで刻みのりや青じそを添えるのもおすすめです。\n\n内容量：80g（1人前）\n保存方法：冷凍保存\n※ご飯は付属しておりません。",
+      "zh": "来自日本青森县八户市的传统地方美食——海胆滑蛋盖饭。\n\n将鲜美浓郁的海胆与洋葱、鸡蛋一同烹制，搭配青紫苏的清香，口感柔和，鲜香浓郁，与热米饭十分相配。\n\n食用方法简单，只需将整袋放入热水中隔水加热，再倒在热米饭上，即可在家享用地道的八户地方美食。也可以根据个人喜好加入海苔丝或青紫苏，增添风味。\n\n净含量：80克（1人份）\n保存方法：冷冻保存\n※本商品不含米饭，需自行准备。",
+      "en": "Enjoy a traditional regional specialty from Hachinohe, Aomori Prefecture: a sea urchin and egg rice bowl.\n\nSea urchin is combined with onions, eggs, and aromatic green shiso, creating a rich yet delicate flavor that pairs beautifully with warm rice.\n\nSimply heat the unopened pouch in hot water and serve over freshly cooked rice. Add shredded nori or green shiso for extra flavor if desired.\n\nNet weight: 80g (1 serving)\nStorage: Keep frozen.\nRice is not included."
+    },
+    "award": {
+      "enabled": false
     }
   }
 ]
